@@ -1,0 +1,26 @@
+# Dependencies and Python caches
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated video outputs and reference analysis
+.hyperframes/
+/export/
+/exports/
+/style_reference/_analysis/
+
+# Local source media
+/raw_footage/
+/style_reference/*.mp4
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.log
+
+# macOS metadata
+.DS_Store
+._*
