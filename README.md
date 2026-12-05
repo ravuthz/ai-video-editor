@@ -16,6 +16,16 @@ Verified on macOS 26.2 on 2026-12-05. FFmpeg, Whisper, and HyperFrames run local
 
 The approved [master style sheet](style_reference/master_style_sheet.md) governs all future production videos. See `style_reference/reference_analysis.md` for evidence and limitations; music and effect settings remain provisional until the references are auditioned. The generic title card is a tool smoke test, not a production style template.
 
+## Doctor — check the whole toolchain
+
+```bash
+tools/doctor.sh                  # ~2 s, offline: tools, versions, venv packages, Whisper models, fonts, layout
+tools/doctor.sh --full           # ~8 s: + FFmpeg encode/loudnorm, edge-tts → Whisper round trip, hyperframes doctor + lint
+tools/doctor.sh --full --offline # smoke tests without the edge-tts network call
+```
+
+Each line is ✓ pass, ! warning (with a → fix hint) or ✗ failure. A version that differs from the table below is a warning, not a failure. The exit status is 1 if anything fails, so it can gate scripts: `tools/doctor.sh && python3.11 tools/render_title_card.py`. When you upgrade a tool, update the `VERIFIED_*` values at the top of the script along with the table.
+
 ## Installed versions
 
 | Tool | Verified version | Installation found |
