@@ -221,3 +221,16 @@ ffmpeg -ss 12 -i raw_footage/clip.mp4 -t 16 \
 ```
 
 Preserve originals, correct captions, follow the approved master sheet, inspect decoded final frames, and listen to the final audio before delivery.
+
+## Production: AI Video Editor short (2026-12-05)
+
+A 62.5 s, 1080×1920, 30 fps motion-graphics short about building this workspace, made without a camera recording.
+
+| Step | Command | Output |
+| --- | --- | --- |
+| Voice | `edge-tts --voice en-US-AndrewNeural --rate=+15% --file script.txt --write-media voiceover.mp3 --write-subtitles voiceover.srt` | `projects/ai_video_editor_short/assets/audio/voiceover.{mp3,srt}` (61.2 s) |
+| Word timings | Whisper `small`, `word_timestamps=True` | `assets/audio/words.json`, used to time the captions and every on-screen beat |
+| Music, SFX, mix | `.venv/bin/python tools/make_ai_editor_short_audio.py` | `assets/audio/{music,sfx,mix}.wav` (ignored by Git; rerun the script before rendering); music about 19 dB under the voice with sidechain ducking; two-pass loudnorm to −14 LUFS-I |
+| Render | from the project folder: `../../node_modules/.bin/hyperframes render --quality delivery --fps 30 --output ../../export/ai_video_editor_short/ai_video_editor_short.mp4` | `export/ai_video_editor_short/ai_video_editor_short.mp4` |
+
+The standard HyperFrames render completed in this session (31 s), so the snapshot fallback was not needed. Verified: 1875 frames, 62.500 s, H.264 + AAC 48 kHz stereo, −14.0 LUFS-I, −1.4 dB peak at 4× oversampling; decoded frames inspected; a Whisper transcript of the final file matched all 174 script words, with a mean timing drift of 0.011 s. `hyperframes check` reports 0 errors. The remaining warnings are platform safe-zone notices for the approved lower caption panel (y = 1500–1720) and a few short text holds.

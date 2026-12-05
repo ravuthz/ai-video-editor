@@ -1,0 +1,140 @@
+1
+00:00:00,100 --> 00:00:00,773
+Hi.
+
+2
+00:00:00,723 --> 00:00:02,560
+This is my AI video editor.
+
+3
+00:00:02,560 --> 00:00:05,136
+No, it is not a robot with a tiny beret.
+
+4
+00:00:05,136 --> 00:00:06,169
+It is a folder.
+
+5
+00:00:06,169 --> 00:00:07,821
+A very organized folder.
+
+6
+00:00:07,821 --> 00:00:09,691
+Step one: check the tools.
+
+7
+00:00:09,691 --> 00:00:13,234
+FFmpeg, Whisper, edge-tts, and HyperFrames.
+
+8
+00:00:13,234 --> 00:00:15,647
+Good news: everything was already installed.
+
+9
+00:00:15,647 --> 00:00:16,615
+I did nothing.
+
+10
+00:00:16,615 --> 00:00:17,865
+Best install ever.
+
+11
+00:00:17,865 --> 00:00:19,397
+Step two: tests.
+
+12
+00:00:19,397 --> 00:00:22,060
+FFmpeg made a colorful test clip that beeps.
+
+13
+00:00:22,060 --> 00:00:22,832
+Beautiful.
+
+14
+00:00:22,832 --> 00:00:23,756
+Useless.
+
+15
+00:00:23,756 --> 00:00:24,528
+Beautiful.
+
+16
+00:00:24,528 --> 00:00:27,952
+Whisper listened to my English voice and wrote every word perfectly.
+
+17
+00:00:27,952 --> 00:00:30,723
+Then it tried Khmer, and invented a brand new language.
+
+18
+00:00:30,723 --> 00:00:33,354
+So, no Khmer captions until a human fixes them.
+
+19
+00:00:33,354 --> 00:00:35,082
+HyperFrames made a title card.
+
+20
+00:00:35,082 --> 00:00:38,952
+The normal render was blocked, so we took ninety screenshots and glued them together.
+
+21
+00:00:38,952 --> 00:00:40,050
+That is not cheating.
+
+22
+00:00:40,050 --> 00:00:41,158
+That is engineering.
+
+23
+00:00:41,158 --> 00:00:42,810
+Step three: style.
+
+24
+00:00:42,810 --> 00:00:44,528
+I studied my reference videos.
+
+25
+00:00:44,528 --> 00:00:47,419
+Fonts, colors, cuts, and loudness.
+
+26
+00:00:47,419 --> 00:00:49,354
+Then I wrote one master style sheet.
+
+27
+00:00:49,354 --> 00:00:50,539
+No zoom bursts.
+
+28
+00:00:50,539 --> 00:00:51,571
+No spins.
+
+29
+00:00:51,571 --> 00:00:52,636
+No flashes.
+
+30
+00:00:52,636 --> 00:00:53,800
+We are classy now.
+
+31
+00:00:53,800 --> 00:00:54,876
+And this voice?
+
+32
+00:00:54,876 --> 00:00:57,408
+Also AI, because I do not have a recording.
+
+33
+00:00:57,408 --> 00:00:58,843
+So the editor is ready.
+
+34
+00:00:58,843 --> 00:01:00,332
+Now I just need one thing.
+
+35
+00:01:00,332 --> 00:01:01,223
+A video.
+

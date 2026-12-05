@@ -24,3 +24,6 @@ __pycache__/
 # macOS metadata
 .DS_Store
 ._*
+
+# Generated audio stems (rebuild: .venv/bin/python tools/make_ai_editor_short_audio.py)
+/projects/*/assets/audio/*.wav

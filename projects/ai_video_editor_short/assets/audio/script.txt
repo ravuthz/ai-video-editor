@@ -1,0 +1,13 @@
+Hi. This is my AI video editor. No, it is not a robot with a tiny beret. It is a folder. A very organized folder.
+
+Step one: check the tools. FFmpeg, Whisper, edge-tts, and HyperFrames. Good news: everything was already installed. I did nothing. Best install ever.
+
+Step two: tests. FFmpeg made a colorful test clip that beeps. Beautiful. Useless. Beautiful.
+
+Whisper listened to my English voice and wrote every word perfectly. Then it tried Khmer, and invented a brand new language. So, no Khmer captions until a human fixes them.
+
+HyperFrames made a title card. The normal render was blocked, so we took ninety screenshots and glued them together. That is not cheating. That is engineering.
+
+Step three: style. I studied my reference videos. Fonts, colors, cuts, and loudness. Then I wrote one master style sheet. No zoom bursts. No spins. No flashes. We are classy now.
+
+And this voice? Also AI, because I do not have a recording. So the editor is ready. Now I just need one thing. A video.
