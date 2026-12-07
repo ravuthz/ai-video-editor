@@ -1,7 +1,7 @@
 {
   "name": "ai-video-editor",
   "version": "1.0.0",
-  "description": "```bash",
+  "description": "AI VIDEO EDITOR",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
